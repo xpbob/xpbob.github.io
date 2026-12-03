@@ -35,6 +35,7 @@ const SLUG_MAP: Record<string, string> = {
   unsafe: 'unsafe',
   AOT: 'aot',
   'JDK 25': 'jdk25',
+  'JDK 28': 'jdk28',
   'Spring Boot': 'spring-boot',
   启动优化: 'startup',
   LLVM: 'llvm',
@@ -45,6 +46,7 @@ const SLUG_MAP: Record<string, string> = {
   网关: 'gateway',
   性能: 'performance',
   SIMD: 'simd',
+  值类: 'value-classes',
 
   // ── 预留给后续迁移的功能性术语 ──────────────────────────
   异步: 'async',
